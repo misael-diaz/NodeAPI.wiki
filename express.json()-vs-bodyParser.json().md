@@ -1,0 +1,1 @@
+newer versions of express should use `express.json()` see the explanation in [this](https://stackoverflow.com/questions/47232187/express-json-vs-bodyparser-json) stackoverflow post
